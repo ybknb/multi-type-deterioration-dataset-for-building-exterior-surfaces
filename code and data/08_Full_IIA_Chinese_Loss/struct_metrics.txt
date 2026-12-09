@@ -1,0 +1,15 @@
+Structural group: full-layer IIA + MCALayer + C2PSA, no weighted loss
+Data: G:\alldate validation split, 1,052 images; default validation protocol conf=0.001, NMS IoU=0.7
+
+best epoch = 271
+P  = 0.873
+R  = 0.8001
+mAP50    = 0.8558
+mAP50-95 = 0.6562
+
+last epoch = 300
+mAP50    = 0.8553
+mAP50-95 = 0.6534
+
+Parameters = 2,541,999 (all eight C3k2 blocks contain IIA)
+Training time = 5.62 h (300 epochs, about 67 s per epoch)

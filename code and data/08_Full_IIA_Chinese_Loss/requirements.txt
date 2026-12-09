@@ -1,0 +1,8 @@
+# Python 3.13.7
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128
+numpy==2.5.5
+
+# ultralytics 8.3.80 with C3k2_IIA / MCALayer registered is required
+# Patch the official release following ../02_Model_Code/integration_guide.md, or use the custom branch supplied with this package
+ultralytics==8.3.80

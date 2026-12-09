@@ -1,0 +1,14 @@
+path: G:/alldate
+
+# Original split (train 3709 / val 1052 / test 24)
+# Change 'path' to the local dataset root before use
+train: train
+val: val
+test: test
+
+nc: 4
+names:
+  0: crack
+  1: spalling
+  2: seepage
+  3: mold

@@ -1,0 +1,12 @@
+=== Final model (full-layer IIA + hierarchically weighted Focal-CIoU) ===
+Weights: best.pt (epoch 251)
+Parameters: 2,541,999
+Validation: G:\alldate val, 1,052 images / 2,020 instances
+Protocol: conf=0.001, NMS IoU=0.7 (Ultralytics defaults; no TTA, no post-hoc tuning)
+
+overall  P=0.8504 R=0.8223 mAP50=0.8573 mAP50-95=0.6588
+class            AP50  AP50-95
+crack          0.7196   0.4512
+spalling       0.8885   0.6829
+seepage        0.9946   0.9532
+mold           0.8264   0.5479
